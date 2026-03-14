@@ -56,14 +56,14 @@ Deploy to production with one click:
 
 | Repo | Description |
 |---|---|
-| [meridian-blog](https://github.com/meridian-blog/meridian-blog) | Core platform — backend, frontend, database, API |
-| [website](https://github.com/meridian-blog/website) | Landing page at [meridian.blog](https://meridian.blog) |
+| [meridian](https://github.com/meridian-blog/meridian) | Core platform — backend, frontend, database, API |
+| [meridian-blog.github.io](https://github.com/meridian-blog/meridian-blog.github.io) | Landing page at [meridian.blog](https://meridian.blog) |
 
 ---
 
 ### Contributing
 
-Meridian is early-stage and open to contributions. Check out the issues in [meridian-blog](https://github.com/meridian-blog/meridian-blog/issues) to get started, or open a new one if you have ideas.
+Meridian is early-stage and open to contributions. Check out the issues in [meridian](https://github.com/meridian-blog/meridian/issues) to get started, or open a new one if you have ideas.
 
 ### License
 
